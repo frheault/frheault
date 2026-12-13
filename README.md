@@ -22,7 +22,7 @@ Cycling enthusiast 🚴‍♂️, backcountry camping 🏕️ and science commun
 <br />
 
 **Research Life:**
-  <img align="right" alt="PNG" src="https://ibb.co/QFd7n1DV" width="300" >
+  <img align="right" alt="PNG" src="https://i.ibb.co/1f6YKwzN/brain-wordcloud-artistic-4k.png" width="300" >
 - 🧲 My research interests are with neuroimaging, diffusion MRI and tractography, scientific visualization
 - 💼 I’m assistant professor at the University of Sherbrooke since 2022 [(profile)](https://www.usherbrooke.ca/informatique/nous-joindre/personnel/corps-professoral/professeurs/francois-rheault/)
 - 📜 You can look at my thesis: [Analyse et reconstruction de faisceaux de la matière blanche](https://savoirs.usherbrooke.ca/handle/11143/17255)
