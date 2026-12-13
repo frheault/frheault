@@ -24,7 +24,7 @@ Cycling enthusiast 🚴‍♂️, backcountry camping 🏕️ and science commun
 **Research Life:**
   <img align="right" alt="PNG" src="https://i.ibb.co/chpmZn4/Screenshot-from-2021-09-21-17-56-17.png" width="300" >
 - 🧲 My research interests are with neuroimaging, diffusion MRI and tractography, scientific visualization
-- 💼 I’m doing a postdoctoral fellowship in Electrical and Computer Engineering [(profile)](https://www.vanderbilt.edu/vise/visepeople/francois-rheault/)
+- 💼 I’m assistant professor at the University of Sherbrooke since 2022 [(profile)](https://www.usherbrooke.ca/informatique/nous-joindre/personnel/corps-professoral/professeurs/francois-rheault/)
 - 📜 You can look at my thesis: [Analyse et reconstruction de faisceaux de la matière blanche](https://savoirs.usherbrooke.ca/handle/11143/17255)
 - 📫 Please email via *francois.m.rheault(@)usherbrooke.ca* to reach me
 - 📝 See my [Curriculum Vitae](https://drive.google.com/file/d/1QMkmDpPJNnzZ7ZfNnn_0uUDFEKIenriq/view?usp=sharing) (April 2025)
